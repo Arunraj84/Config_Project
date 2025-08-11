@@ -2,7 +2,10 @@
 name = "my-python-project"
 version = "0.1.0"
 description = "Minimal Python project using uv and nix"
-dependencies = ["requests"]
+dependencies = [
+    "flash>=1.0.3",
+    "requests",
+]
 
 [tool.uv]
-python = "3.11"
+python = "3.10"
